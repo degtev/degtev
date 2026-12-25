@@ -8,7 +8,6 @@
 
 Разрабатываю **интернет-магазины** и **системы мониторинга** на Node.js, PHP и React. Проектирую микросервисы, пишу модули для 1С-Битрикс, подключаю товарный поиск, оплату и доставку.
 
-
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-ru-dark.svg"><img src="./assets/tech-ru.svg" alt="Технологии"></picture></h2>
 
 <p align="center">
@@ -45,5 +44,3 @@
   <img src="./assets/commits-ru.svg" width="368" alt="Коммиты по месяцам">
   <img src="./assets/languages-ru.svg" width="368" alt="Число репозиториев по основному языку">
 </p>
-
-Мои коммиты в основных ветках публичных и приватных репозиториев. На графике языков каждый репозиторий с моими коммитами учтён один раз.

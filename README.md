@@ -8,7 +8,6 @@
 
 I build **e-commerce platforms** and **monitoring tools** with Node.js, PHP and React. I design microservices, develop modules for 1C-Bitrix and connect stores to search engines, payment providers and delivery services.
 
-
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-dark.svg"><img src="./assets/tech.svg" alt="Tech stack"></picture></h2>
 
 <p align="center">
