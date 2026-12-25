@@ -1,4 +1,4 @@
-<img src="./assets/banner.png" width="100%" alt="Vladimir Degtev · Full-stack developer">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner.png"><img src="./assets/banner.gif" width="100%" alt="Vladimir Degtev · Full-stack developer"></picture>
 
 <p align="center">
   <a href="https://t.me/VladimirDegtev"><img src="./assets/telegram.svg" height="34" alt="Telegram · @VladimirDegtev"></a>
