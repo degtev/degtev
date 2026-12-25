@@ -1,9 +1,9 @@
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/landscape.png"><img src="./assets/landscape.gif" width="100%" alt="Владимир Дегтев · Full-stack разработчик"></picture>
 
 <p align="center">
-  <a href="https://t.me/VladimirDegtev"><img src="./assets/telegram.svg" height="34" alt="Telegram · @VladimirDegtev"></a>
-  <a href="mailto:mr.dolte@yandex.ru"><img src="./assets/email.svg" height="34" alt="mr.dolte@yandex.ru"></a>
-  <a href="./README.md"><img src="./assets/en.svg" height="34" alt="English version"></a>
+  <a href="https://t.me/VladimirDegtev"><img src="./assets/telegram.svg" height="41" alt="Telegram · @VladimirDegtev"></a>
+  <a href="mailto:mr.dolte@yandex.ru"><img src="./assets/email.svg" height="41" alt="mr.dolte@yandex.ru"></a>
+  <a href="./README.md"><img src="./assets/en.svg" height="41" alt="English version"></a>
 </p>
 
 Разрабатываю **интернет-магазины** и **системы мониторинга** на Node.js, PHP и React. Проектирую микросервисы, пишу модули для 1С-Битрикс, подключаю товарный поиск, оплату и доставку.
@@ -44,3 +44,5 @@
   <img src="./assets/commits-ru.svg" width="368" alt="Коммиты по месяцам">
   <img src="./assets/languages-ru.svg" width="368" alt="Число репозиториев по основному языку">
 </p>
+
+<img src="./assets/winter.svg" width="100%" alt="">

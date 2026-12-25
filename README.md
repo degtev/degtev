@@ -1,9 +1,9 @@
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/landscape.png"><img src="./assets/landscape.gif" width="100%" alt="Vladimir Degtev · Full-stack developer"></picture>
 
 <p align="center">
-  <a href="https://t.me/VladimirDegtev"><img src="./assets/telegram.svg" height="34" alt="Telegram · @VladimirDegtev"></a>
-  <a href="mailto:mr.dolte@gmail.com"><img src="./assets/email.svg" height="34" alt="mr.dolte@gmail.com"></a>
-  <a href="./README.ru.md"><img src="./assets/ru.svg" height="34" alt="Русская версия"></a>
+  <a href="https://t.me/VladimirDegtev"><img src="./assets/telegram.svg" height="41" alt="Telegram · @VladimirDegtev"></a>
+  <a href="mailto:mr.dolte@gmail.com"><img src="./assets/email.svg" height="41" alt="mr.dolte@gmail.com"></a>
+  <a href="./README.ru.md"><img src="./assets/ru.svg" height="41" alt="Русская версия"></a>
 </p>
 
 I build **e-commerce platforms** and **monitoring tools** with Node.js, PHP and React. I design microservices, develop modules for 1C-Bitrix and connect stores to search engines, payment providers and delivery services.
@@ -44,3 +44,5 @@ I build **e-commerce platforms** and **monitoring tools** with Node.js, PHP and 
   <img src="./assets/commits.svg" width="368" alt="Monthly commit counts">
   <img src="./assets/languages.svg" width="368" alt="Repositories by primary language">
 </p>
+
+<img src="./assets/winter.svg" width="100%" alt="">
