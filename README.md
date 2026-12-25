@@ -1,40 +1,47 @@
-# Hi!
+<img src="./assets/banner.png" width="100%" alt="Vladimir Degtev · Full-stack developer">
 
-I'm a Full-Stack developer with experience building scalable web applications, monitoring systems, AI integrations, and e-commerce platforms. I design modern microservice architectures with Node.js and work with classic server-side stacks using PHP.
+<p align="center">
+  <a href="https://t.me/VladimirDegtev"><img src="./assets/telegram.svg" height="34" alt="Telegram · @VladimirDegtev"></a>
+  <a href="mailto:mr.dolte@gmail.com"><img src="./assets/email.svg" height="34" alt="mr.dolte@gmail.com"></a>
+  <a href="./README.ru.md"><img src="./assets/ru.svg" height="34" alt="Русская версия"></a>
+</p>
 
-## My Tech Stack
-
-* **Frontend:** React, TypeScript, Material UI, Ant Design, Vite, HTML/CSS.
-* **Backend:** Node.js, Express, Fastify, NestJS, NextJS, PHP.
-* **Databases & Search:** PostgreSQL, MySQL, Redis, Elasticsearch.
-* **ORMs:** Prisma ORM, Drizzle ORM, TypeORM.
-* **CMS:** 1C-Bitrix, WordPress, Strapi, PayLoad.
-* **Integrations:** Payment gateways, delivery services, 1С, Bitrix24, amoCRM, RetailCRM, MoySklad.
-* **Infrastructure & APIs:** Linux servers, Socket.IO, Telegram Bot API, OAuth integrations.
-
-## Contacts
-
-*   **Telegram:** [@VladimirDegtev](https://t.me/VladimirDegtev)
-*   **Email:** mr.dolte@gmail.com
-
----
+I build **e-commerce platforms** and **monitoring tools** with Node.js, PHP and React. I design microservices, develop modules for 1C-Bitrix and connect stores to search engines, payment providers and delivery services.
 
 
-# Привет!
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-dark.svg"><img src="./assets/tech.svg" alt="Tech stack"></picture></h2>
 
-Я Full-Stack разработчик с опытом создания масштабируемых веб-приложений, систем мониторинга, AI-интеграций и e-commerce платформ. Проектирую современные микросервисные архитектуры на Node.js и работаю с классическим серверным стеком на PHP.
+<p align="center">
+  <img src="./assets/typescript.svg" width="50" alt="TypeScript" title="TypeScript">
+  <img src="./assets/react.svg" width="50" alt="React" title="React">
+  <img src="./assets/nextdotjs.svg" width="50" alt="Next.js" title="Next.js">
+  <img src="./assets/vite.svg" width="50" alt="Vite" title="Vite">
+  <img src="./assets/nodedotjs.svg" width="50" alt="Node.js" title="Node.js">
+  <img src="./assets/nestjs.svg" width="50" alt="NestJS" title="NestJS">
+  <img src="./assets/php.svg" width="50" alt="PHP" title="PHP">
+  <img src="./assets/postgresql.svg" width="50" alt="PostgreSQL" title="PostgreSQL">
+  <img src="./assets/mysql.svg" width="50" alt="MySQL" title="MySQL">
+  <img src="./assets/redis.svg" width="50" alt="Redis" title="Redis">
+  <img src="./assets/elasticsearch.svg" width="50" alt="Elasticsearch" title="Elasticsearch">
+  <img src="./assets/linux.svg" width="50" alt="Linux" title="Linux">
+</p>
 
-## Мой стек
+<details>
+<summary>Full stack and integrations</summary>
 
-* **Frontend:** React, TypeScript, Material UI, Ant Design, Vite, HTML/CSS.
-* **Backend:** Node.js, Express, Fastify, NestJS, NextJS, PHP.
-* **Базы данных и поиск:** PostgreSQL, MySQL, Redis, Elasticsearch.
-* **ORM:** Prisma ORM, , Drizzle ORM, TypeORM.
-* **CMS:** 1C-Bitrix, WordPress, Strapi, PayLoad.
-* **Интеграции:** Платежные системы, службы доставки, 1С, Битрикс24, amoCRM, RetailCRM, МойСклад.
-* **Инфраструктура и API:** Linux сервера, Socket.IO, Telegram Bot API, OAuth-интеграции.
+- **Frontend** · React, TypeScript, Next.js, Vite, Material UI, Ant Design, HTML, CSS
+- **Backend** · Node.js, Express, Fastify, NestJS, PHP
+- **Data and search** · PostgreSQL, MySQL, Redis, Elasticsearch
+- **ORM** · Prisma, Drizzle ORM, TypeORM
+- **CMS** · 1C-Bitrix, WordPress, Strapi, Payload
+- **Integrations** · AI services, payments, shipping, 1C, Bitrix24, amoCRM, RetailCRM, MoySklad
+- **Infrastructure and APIs** · Linux, Socket.IO, Telegram Bot API, OAuth
 
-## Контакты
+</details>
 
-* **Telegram:** [@VladimirDegtev](https://t.me/VladimirDegtev)
-* **Email:** mr.dolte@yandex.ru
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg"><img src="./assets/activity.svg" alt="GitHub activity"></picture></h2>
+
+<p align="center">
+  <img src="./assets/commits.svg" width="368" alt="Monthly commit counts">
+  <img src="./assets/languages.svg" width="368" alt="Repositories by primary language">
+</p>
